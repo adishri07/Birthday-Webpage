@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You Bhaiya 💝</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="orb orb-1"></div>
+<div class="orb orb-2"></div>
+<div id="sparkles"></div>
+
+<div class="page">
+
+  <p class="eyebrow fade-up delay-1">✦ With all the love ✦</p>
+  <div class="rule rule-wide fade-up delay-2"></div>
+  <h2 class="section-title fade-up delay-2">A <em>Message</em> For You</h2>
+  <div class="rule fade-up delay-2"></div>
+
+  <button class="btn-primary fade-up delay-3" onclick="showMessage()" id="revealBtn">
+    <span>Tap to Reveal</span>
+    <span>💝</span>
+  </button>
+
+  <!-- Message 1 -->
+  <div id="message" class="message-card">
+    <p>
+      Some people bring the drama,<br>others bring the tech.
+    </p>
+    <div class="message-divider"></div>
+    <p>
+      You proudly bring <em style="font-style:italic; color: var(--gold-light);">both</em> —<br>
+      like a full-stack overactor! 😂💻
+    </p>
+    <div class="message-divider"></div>
+    <p>
+      Stay epic, Bhaiya! 🚀💙
+    </p>
+  </div>
+
+  <!-- Message 2 (bonus) -->
+  <div id="message2" class="message-card" style="margin-top: 16px;">
+    <p style="font-size:1.05rem; color: var(--muted);">
+      And honestly —
+    </p>
+    <div class="message-divider"></div>
+    <p>
+      Having someone who geeks out with you at 2 AM about<br>
+      <em style="font-style:italic; color:var(--gold-light);">random tech rabbit holes</em> is a rare gift.
+    </p>
+    <div class="message-divider"></div>
+    <p>
+      Thanks for being that person, Bhaiya.<br>
+      Here's to many more late-night convos &amp; countless chai breaks. ☕✨
+    </p>
+  </div>
+
+  <!-- Like section -->
+  <div id="likeSection" class="like-section">
+    <h3>Did you like it?</h3>
+    <div class="btn-group">
+      <button id="yesBtn">Yes 💙</button>
+      <button id="noBtn">No 😜</button>
+    </div>
+    <p id="reactionMsg" style="margin-top: 20px; font-family: 'Cormorant Garamond', serif; font-size:1.1rem; color: var(--gold-light); min-height: 28px;"></p>
+  </div>
+
+</div>
+
+<canvas id="confettiCanvas"></canvas>
+<script src="script.js"></script>
+</body>
+</html>

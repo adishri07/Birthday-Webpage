@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Memories 💫</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="orb orb-1"></div>
+<div class="orb orb-2"></div>
+<div id="sparkles"></div>
+
+<div class="page" style="padding-top: 80px;">
+
+  <p class="eyebrow fade-up delay-1">✦ A walk down memory lane ✦</p>
+  <div class="rule rule-wide fade-up delay-2"></div>
+  <h2 class="section-title fade-up delay-2">Some <em>Fun</em> Memories</h2>
+  <div class="rule fade-up delay-2"></div>
+
+  <!-- Images -->
+  <div class="gallery-grid fade-up delay-3">
+    <img src="media/img1.jpg" alt="Memory 1" onclick="openImage(this)">
+    <img src="media/img2.jpg" alt="Memory 2" onclick="openImage(this)">
+    <img src="media/img3.jpg" alt="Memory 3" onclick="openImage(this)">
+    <img src="media/img4.jpg" alt="Memory 4" onclick="openImage(this)">
+    <img src="media/img5.jpg" alt="Memory 5" onclick="openImage(this)">
+    <img src="media/img6.jpg" alt="Memory 6" onclick="openImage(this)">
+    <img src="media/img7.jpg" alt="Memory 7" onclick="openImage(this)">
+  </div>
+
+  <!-- Videos -->
+  <p class="eyebrow fade-up delay-3" style="margin-top: 60px;">✦ Special moments ✦</p>
+  <div class="rule fade-up delay-3"></div>
+
+  <div class="video-grid fade-up delay-4">
+    <video controls>
+      <source src="media/vid1.mp4" type="video/mp4">
+    </video>
+    <video controls>
+      <source src="media/vid2.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <button class="btn-primary fade-up delay-5" style="margin-top: 56px;" onclick="goToWish()">
+    <span>Final Message</span>
+    <span style="font-size:1.1em">→</span>
+  </button>
+
+</div>
+
+<!-- Modal -->
+<div id="imageModal" class="modal" onclick="closeImage()">
+  <span class="modal-close" onclick="closeImage()">✕</span>
+  <img id="modalImg" alt="Memory">
+</div>
+
+<canvas id="confettiCanvas"></canvas>
+<script src="script.js"></script>
+</body>
+</html>
